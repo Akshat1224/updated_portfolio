@@ -17,19 +17,19 @@ const CountUp = CountUpPkg.default ?? CountUpPkg;
 
 const stats = [
   {
-    value: 405,
+    value: 576,
     suffix: "+",
     label: "LeetCode Problems",
-    subLabel: "225 Medium · 140 Easy · 44 Hard",
+    subLabel: "320 Medium · 194 Easy · 62 Hard",
     color: "orange",
     icon: Code2,
     category: "Coding",
   },
   {
-    value: 146,
+    value: 174,
     suffix: "+",
     label: "GFG Problems",
-    subLabel: "Institute Rank: 5058",
+    subLabel: "Institute Rank: 3784 · Coding Score: 567",
     color: "green",
     icon: Code2,
     category: "Coding",
@@ -59,15 +59,15 @@ const stats = [
 const profiles = [
   {
     name: "LeetCode",
-    stats: ["405+ Problems", "225 Medium", "44 Hard"],
+    stats: ["576+ Problems", "320 Medium", "62 Hard"],
     color: "orange",
     link: "https://leetcode.com/u/akshatkushwaha7oct2003/",
-    rating: "~1434",
+    rating: "1,540",
     techKey: "LeetCode",
   },
   {
     name: "GeeksforGeeks",
-    stats: ["146+ Problems", "Institute Rank 5058"],
+    stats: ["174+ Problems", "Coding Score 567", "Institute Rank 3784"],
     color: "green",
     link: "https://www.geeksforgeeks.org/profile/akshatkushwa6ul6?tab=overview",
     rating: "4 Star",

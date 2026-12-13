@@ -7,6 +7,24 @@ import { IconChipRow } from "./icons/IconChip";
 
 const experiences = [
   {
+    company: "Infosys",
+    companyKey: "Infosys",
+    role: "Specialist Programmer",
+    dates: "Dec 2026 – Present",
+    location: "Mysore, Karnataka · Full-time",
+    current: true,
+    stack: [],
+    responsibilities: [
+      "Working as a Specialist Programmer at Infosys, contributing to software development and technology-driven solutions.",
+    ],
+    metrics: [
+      { value: "Full-time", label: "Employment Type" },
+      { value: "Present", label: "Status" },
+      { value: "Dec 2026", label: "Start Date" },
+      { value: "Mysore", label: "Location" },
+    ],
+  },
+  {
     company: "Samsung Electro-Mechanics",
     companyKey: "Samsung",
     role: "Software Development Engineer Intern",
@@ -75,9 +93,11 @@ export default function Experience() {
                 <div className="flex-1 min-w-0">
                   <div className="flex flex-wrap items-center gap-2 mb-0.5">
                     <h3 className="text-lg font-bold theme-text">{exp.role}</h3>
-                    <span className="px-2.5 py-0.5 rounded-full text-xs font-medium border bg-blue-500/10 text-blue-500 border-blue-500/20">
-                      Current
-                    </span>
+                    {exp.current && (
+                      <span className="px-2.5 py-0.5 rounded-full text-xs font-medium border bg-blue-500/10 text-blue-500 border-blue-500/20">
+                        Current
+                      </span>
+                    )}
                   </div>
                   <p className="font-semibold text-blue-500 text-sm">
                     {exp.company}
@@ -111,8 +131,9 @@ export default function Experience() {
                 </motion.div>
               </button>
 
-              <div className="grid grid-cols-2 sm:grid-cols-4 border-t border-[var(--border)]">
-                {exp.metrics.map((m) => (
+              {exp.metrics.length > 0 && (
+                <div className="grid grid-cols-2 sm:grid-cols-4 border-t border-[var(--border)]">
+                  {exp.metrics.map((m) => (
                   <div
                     key={m.label}
                     className="p-4 border-r border-[var(--border)] last:border-r-0 bg-blue-500/5"
@@ -125,7 +146,8 @@ export default function Experience() {
                     </div>
                   </div>
                 ))}
-              </div>
+                </div>
+              )}
 
               <AnimatePresence initial={false}>
                 {isOpen && (
@@ -156,12 +178,14 @@ export default function Experience() {
                           ))}
                         </ul>
                       </div>
-                      <div>
-                        <h4 className="text-xs font-bold uppercase tracking-widest theme-text-subtle mb-3">
-                          Tech Stack Used
-                        </h4>
-                        <IconChipRow items={exp.stack} />
-                      </div>
+                      {exp.stack.length > 0 && (
+                        <div>
+                          <h4 className="text-xs font-bold uppercase tracking-widest theme-text-subtle mb-3">
+                            Tech Stack Used
+                          </h4>
+                          <IconChipRow items={exp.stack} />
+                        </div>
+                      )}
                     </div>
                   </motion.div>
                 )}

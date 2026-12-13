@@ -18,7 +18,7 @@ import {
   SiNpm,
   SiVite,
 } from "react-icons/si";
-import { Brain, Network, Shield, FileText, Sparkles, Palette, Coffee, Database, Box, Cpu, Globe, Zap, Layout, Terminal as TerminalIcon, Server, Code, Trophy, Award, Monitor, Hexagon } from "lucide-react";
+import { Brain, Network, Shield, FileText, Sparkles, Palette, Coffee, Database, Box, Cpu, Globe, Zap, Layout, Terminal as TerminalIcon, Server, Code, Trophy, Award, Monitor, Hexagon, Building2 } from "lucide-react";
 
 /** Normalize tech name to lookup key */
 export function normalizeTechKey(name) {
@@ -93,6 +93,7 @@ export const TECH_ICON_MAP = {
   chrome: { icon: Globe, color: "text-[#4285F4]", label: "Chrome DevTools" },
   figma: { icon: Layout, color: "text-[#F24E1E]", label: "Figma" },
   samsung: { icon: Cpu, color: "text-[#1428A0]", label: "Samsung" },
+  infosys: { icon: Building2, color: "text-blue-600", label: "Infosys" },
   leetcode: { icon: Trophy, color: "text-[#FFA116]", label: "LeetCode" },
   geeksforgeeks: { icon: Award, color: "text-[#2F8D46]", label: "GeeksforGeeks" },
   hackerrank: { icon: Code, color: "text-[#2EC866]", label: "HackerRank" },

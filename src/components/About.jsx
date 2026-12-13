@@ -4,6 +4,16 @@ import { Briefcase, MapPin } from "lucide-react";
 import Section from "./Section";
 import { IconChipRow } from "./icons/IconChip";
 
+const infosysJourney = {
+  year: "Dec 2026 – Present",
+  title: "Specialist Programmer",
+  org: "Infosys",
+  location: "Mysore, Karnataka",
+  detail: "Contributing to software development and technology-driven solutions",
+  tags: ["Full-time"],
+  metrics: ["Currently working", "Software development"],
+};
+
 const samsungJourney = {
   year: "Jun 2025 – Jun 2026",
   title: "SDE Intern",
@@ -103,24 +113,30 @@ export default function About() {
             <div className="w-12 h-1 bg-blue-500 rounded mb-6" />
           </div>
           <p className="theme-text-muted leading-relaxed">
-            B.Tech CSE student at{" "}
+            B.Tech in Computer Science &amp; Engineering from{" "}
             <span className="theme-text font-medium">
               Lovely Professional University
             </span>{" "}
-            (CGPA 8.70) with hands-on experience building scalable full-stack
-            apps and AI-powered systems.
+            (CGPA 8.70), currently working as a{" "}
+            <span className="theme-text font-medium">
+              Specialist Programmer at Infosys
+            </span>
+            , contributing to software development and technology-driven
+            solutions.
           </p>
           <p className="theme-text-muted leading-relaxed">
-            Passionate about{" "}
-            <span className="text-blue-500 font-medium">Agentic AI</span>, LLM
-            integration, and prompt engineering. Solved 400+ problems on
-            LeetCode and love tackling hard engineering challenges.
+            Passionate about software engineering, problem-solving, full-stack
+            and backend development, and emerging AI technologies including{" "}
+            <span className="text-blue-500 font-medium">Agentic AI</span> and
+            LLM integration. Strong foundation in modern web technologies and
+            programming languages — solved 570+ problems on LeetCode and love
+            tackling hard engineering challenges.
           </p>
           <div className="grid grid-cols-2 gap-4 pt-2">
             {[
-              { label: "Location", value: "Bengaluru, India" },
+              { label: "Location", value: "Mysore, Karnataka" },
               { label: "Email", value: "akshatkushwaha7oct2003@gmail.com" },
-              { label: "Status", value: "Available" },
+              { label: "Status", value: "Specialist Programmer @ Infosys" },
               { label: "Interests", value: "AI, Systems, OSS" },
             ].map(({ label, value }) => (
               <div key={label}>
@@ -137,6 +153,7 @@ export default function About() {
           <h3 className="text-xs font-semibold theme-text-subtle mb-6 uppercase tracking-widest">
             My Journey
           </h3>
+          <TimelineItem item={infosysJourney} />
           <TimelineItem item={samsungJourney} />
         </div>
       </div>

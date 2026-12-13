@@ -48,7 +48,7 @@ export default function Hero() {
           </span>
           <span className="inline-flex items-center gap-2 py-1.5 px-4 rounded-full theme-surface theme-text-muted text-sm font-medium">
             <Sparkles className="w-3.5 h-3.5 text-blue-500 shrink-0" strokeWidth={1.75} />
-            Currently @ Samsung Electro-Mechanics
+            Currently @ Infosys — Specialist Programmer
           </span>
         </motion.div>
 
